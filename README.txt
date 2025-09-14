@@ -12,7 +12,7 @@ Simple plugin management for Vim, written in Ruby. Graft lets you configure whic
 
 4. Run the manager:
 
-./graft.rb
+rake
 
 5. Open Vim or Neovim and check that plugins are loaded:
 
