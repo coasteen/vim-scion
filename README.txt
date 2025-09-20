@@ -25,3 +25,5 @@ Everything listed in config.rb will be installed automatically.
 - To add a plugin: append it to the plugins array and rerun ./graft.rb.
 
 - To remove a plugin: delete its entry from the array and remove its folder under pack/graft/start.
+
+- If Installed into a run time path, you can use `:EditPlugins` and `:SyncPlugins` commands from Vim.
