@@ -1,6 +1,6 @@
 CONFIG = {
   # Runtime path (e.g ~/.vim), tilde is supported.
-  runtime: "~/.local/share/nvim",
+  runtime: "~/.config/nvim",
   plugins: [
     # GitHub shortcuts.
     "tpope/vim-fugitive",
