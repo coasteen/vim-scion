@@ -41,7 +41,7 @@ PL.each do |plugin|
   end
   
   # install plugin
-  if system("git clone #{link} #{RT}/#{name}")
+  if system("git clone #{link} #{RT}/#{name} --depth=1")
     puts("Done: install plugin #{link}")
   else
     puts("Fatal: failed to install plugin #{link}")
