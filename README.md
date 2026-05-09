@@ -6,4 +6,4 @@ Run `./scion.rb --help` for more information/help.
 Addiotionally, you could utilize the Rakefile by running 
 `rake -- --help`, instead.
 
-[!WARNING] The middle dashes are required!
+WARNING! The middle dashes are required!
