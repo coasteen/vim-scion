@@ -1,12 +1,10 @@
 CONFIG = {
-  # Runtime path (e.g ~/.vim), tilde is supported.
-  runtime: "~/.config/nvim",
+  runtime: "~/.config/nvim", # or ~/.vim for regular vim!
   plugins: [
-    # GitHub shortcuts.
     "tpope/vim-fugitive",
     "tpope/vim-sensible",
-
-    # Full Links
+    "tpope/vim-vinegar",
+    #full links:
     "https://github.com/preservim/nerdtree.git",
   ]
 }
